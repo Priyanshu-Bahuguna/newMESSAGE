@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "666391749170",
+    "project_id": "newmessage-4d5f9",
+    "storage_bucket": "newmessage-4d5f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666391749170:android:f0f1b6c1d653156f16922b",
+        "android_client_info": {
+          "package_name": "com.example.newmessage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsoPno14cYWcXaRU7I8gRryJa58mci9Bw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

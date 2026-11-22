@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_light">#F8F9FA</color>
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#5D5E62</color>
+    <color name="fab_background">#D0E1FD</color>
+    <color name="fab_icon">#001D36</color>
+    <color name="icon_gray">#44474E</color>
+    <color name="divider">#E1E2E4</color>
+    <color name="selected_item_background">#E3F2FD</color>
+</resources>
